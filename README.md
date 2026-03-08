@@ -44,4 +44,4 @@ npm run dev
 Server qalxdıqdan sonra terminalda göstərilən localhost linkinə (məsəlçün: `http://localhost:5173`) daxil olaraq layihəni görə bilərsiniz.
 
 ## Canlı Link (Live Preview)
-🚀 **Deploy Link:** [https://autoparts-frontend-task.vercel.app/](https://autoparts-frontend-task.vercel.app/) *(Nümunə Linkdir - Deploy edildikdən sonra yenilənməlidir)*
+🚀 **Deploy Link:** [https://justtask-nu.vercel.app/](https://justtask-nu.vercel.app/)
