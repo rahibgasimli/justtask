@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "Michelin Pilot Sport 4 - R17",
+        "price": 250,
+        "image": "https://cdn.akakce.com/z/michelin/michelin-pilot-sport-4-225-45-r17-94y-xl.jpg",
+        "category": "Təkərlər"
+    },
+    {
+        "id": 2,
+        "name": "Castrol EDGE 5W-30 Tam Sintetik Motor Yağı",
+        "price": 75,
+        "image": "https://m.media-amazon.com/images/I/71oXF8xXwJL._AC_SL1500_.jpg",
+        "category": "Yağlar"
+    },
+    {
+        "id": 3,
+        "name": "BOSCH Aerotwin Şüşəsilənlər",
+        "price": 45,
+        "image": "https://m.media-amazon.com/images/I/71L0V44Y8ZL._AC_SL1500_.jpg",
+        "category": "Ehtiyat Hissələri"
+    },
+    {
+        "id": 4,
+        "name": "70mai Dash Cam Pro Plus+ Videoqeydiyyatçı",
+        "price": 140,
+        "image": "https://m.media-amazon.com/images/I/61aW1QO7GKL._AC_SL1500_.jpg",
+        "category": "Elektronika"
+    },
+    {
+        "id": 5,
+        "name": "Pioneer MVH-S320BT Avtomagnitola",
+        "price": 180,
+        "image": "https://m.media-amazon.com/images/I/71N7R7gM4vL._AC_SL1500_.jpg",
+        "category": "Elektronika"
+    },
+    {
+        "id": 6,
+        "name": "VARTA Silver Dynamic 74Ah Akkumulyator",
+        "price": 210,
+        "image": "https://m.media-amazon.com/images/I/71lq71-J8BL._AC_SL1500_.jpg",
+        "category": "Ehtiyat Hissələri"
+    }
+]
