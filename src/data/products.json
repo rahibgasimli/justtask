@@ -10,35 +10,35 @@
         "id": 2,
         "name": "Castrol EDGE 5W-30 Tam Sintetik Motor Yağı",
         "price": 75,
-        "image": "https://m.media-amazon.com/images/I/71oXF8xXwJL._AC_SL1500_.jpg",
+        "image": "https://i5.walmartimages.com/seo/Castrol-EDGE-High-Mileage-5W-30-Advanced-Full-Synthetic-Motor-Oil-5-Quarts_b5fa007d-4bff-477f-84bc-2f02ab295e13.00ce219c91e8e218d2701ae4b301e40f.jpeg",
         "category": "Yağlar"
     },
     {
         "id": 3,
         "name": "BOSCH Aerotwin Şüşəsilənlər",
         "price": 45,
-        "image": "https://m.media-amazon.com/images/I/71L0V44Y8ZL._AC_SL1500_.jpg",
+        "image": "https://strgimgr.umico.az/img/product/1680/4ce85e30-150a-40dd-9fa2-83e8fac29b7c.jpeg",
         "category": "Ehtiyat Hissələri"
     },
     {
         "id": 4,
         "name": "70mai Dash Cam Pro Plus+ Videoqeydiyyatçı",
         "price": 140,
-        "image": "https://m.media-amazon.com/images/I/61aW1QO7GKL._AC_SL1500_.jpg",
+        "image": "https://strgimgr.umico.az/sized/840/485980-d36b01e461eda56b53971df12ec3b5f5.jpg",
         "category": "Elektronika"
     },
     {
         "id": 5,
-        "name": "Pioneer MVH-S320BT Avtomagnitola",
+        "name": "Pioneer MVH-S320BT",
         "price": 180,
-        "image": "https://m.media-amazon.com/images/I/71N7R7gM4vL._AC_SL1500_.jpg",
+        "image": "https://pioneer-car.eu/media/6b/2b/0b/1689675072/36f236e109694c4987b8729b900b7049.jpg",
         "category": "Elektronika"
     },
     {
         "id": 6,
         "name": "VARTA Silver Dynamic 74Ah Akkumulyator",
         "price": 210,
-        "image": "https://m.media-amazon.com/images/I/71lq71-J8BL._AC_SL1500_.jpg",
+        "image": "https://dusj4r71pmvop.cloudfront.net/5715/7356/3427/577400078_H6-L3_R.png",
         "category": "Ehtiyat Hissələri"
     }
 ]
